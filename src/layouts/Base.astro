@@ -34,12 +34,28 @@ const nav = [{ label: 'Work', path: 'work/' }, { label: 'Writing', path: 'writin
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
     </header>
     <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>{nav.map(item => <a href={url(item.path)}>{item.label}</a>)}<a href={`mailto:${profile.email}`}>Get in touch ↗</a></nav>
+    <div class="reading-progress" aria-hidden="true" hidden><span></span></div>
     <main id="main"><slot /></main>
     <footer class="site-footer shell">
       <div class="footer-top"><div><span class="eyebrow">A conversation starts here</span><h2>Let’s talk systems.</h2><a class="email-link" href={`mailto:${profile.email}`}>{profile.email} <span aria-hidden="true">↗</span></a></div><div class="footer-links"><a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={url('resume.pdf')}>Résumé ↗</a><a href={url('rss.xml')}>RSS ↗</a></div></div>
       <div class="footer-bottom"><span>© {new Date().getFullYear()} Khalil Ben Maaoui</span><span>Dresden, Germany <span class="small-dot"></span> Built with care, kept simple.</span><a href={url('colophon/')}>Colophon</a></div>
     </footer>
     <script>
+      const reading = document.querySelector<HTMLElement>('.reading-progress');
+      const main = document.querySelector<HTMLElement>('#main');
+      if (reading && main && main.querySelector('.post-header, .editorial-project')) {
+        reading.hidden = false;
+        const updateReading = () => {
+          const start = main.getBoundingClientRect().top + window.scrollY;
+          const distance = Math.max(1, main.offsetHeight - window.innerHeight);
+          const fraction = Math.max(0, Math.min(1, (window.scrollY - start) / distance));
+          reading.style.setProperty('--reading-progress', String(fraction));
+        };
+        window.addEventListener('scroll', updateReading, { passive: true });
+        window.addEventListener('resize', updateReading);
+        window.addEventListener('load', updateReading, { once: true });
+        updateReading();
+      }
       const button = document.querySelector<HTMLButtonElement>('.menu-toggle');
       const menu = document.getElementById('mobile-nav');
       function closeMenu() { if (!button || !menu) return; button.setAttribute('aria-expanded', 'false'); button.setAttribute('aria-label', 'Open navigation'); menu.hidden = true; }
