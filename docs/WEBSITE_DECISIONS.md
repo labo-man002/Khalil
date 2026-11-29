@@ -15,6 +15,10 @@ The professional-identity redesign supersedes the earlier dark-forest cinematic 
 - Write in a clear, personal, direct voice. Avoid clichés, generic promotional copy, and inflated claims about complexity or impact.
 - Ask focused questions when they would improve the result. Khalil explicitly welcomes questions about design and presentation preferences.
 
+## Reader journey — 29 November 2026
+
+The owner found the prior professional redesign misleading and incoherent. The homepage is a single sequence: identity → professional evidence → engineering perspective derived from that experience → independent Computelligence work → a curated technical reading sequence → profile/contact. Avoid repeating the project in another promotional section. Do not send visitors to the same destination under different promises; distinguish internal section anchors, case studies, archives and external sources. Case-study pages lead into their own content and conclude with a relevant next reading step; external sources are supplementary. The existing educational demos remain secondary. Preserve clear implementation-versus-research boundaries and all established URLs. This supersedes earlier cinematic homepage and promotional story decisions.
+
 ## Profile and professional work
 
 - Use the latest supplied `Khalil_Ben_Maaoui_Distributed_Systems_CV.pdf` as the profile and experience reference. The downloadable copy is `public/resume.pdf`.
