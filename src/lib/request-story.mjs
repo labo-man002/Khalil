@@ -13,3 +13,10 @@ export function chooseUnits(policy, nodes = inventory, count = 2) {
     (policy === 'pack' ? 1 : -1) * (distance(a) - distance(b)) || a.node - b.node
   ).slice(0, count).map(n => n.gpu);
 }
+
+/** Counterfactual on the same snapshot: only the selected units change. */
+export function placementConsequences(policy, nodes = inventory, count = 2, nextNode = 14) {
+  const selected = chooseUnits(policy, nodes, count);
+  const remaining = nodes.filter(n => n.free && !selected.includes(n.gpu));
+  return { selected, remaining, nextFeasible: remaining.some(n => n.node === nextNode) };
+}

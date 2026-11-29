@@ -1,6 +1,6 @@
 # Website and blog decisions
 
-Last updated: 10 November 2026.
+Last updated: 29 November 2026.
 
 This is the durable record of Khalil Ben Maaoui's choices for the portfolio and blog. Read it before future changes. Later explicit user direction takes precedence; revise the relevant decision when it changes. Implementation notes describe the current site and should be checked against source as the projects evolve.
 
@@ -22,7 +22,8 @@ This is the durable record of Khalil Ben Maaoui's choices for the portfolio and 
 ## Project accuracy and imagery
 
 - Read the actual project before proposing work or writing about it. Describe implemented behavior precisely and identify exploratory extensions as such.
-- The public workload-management project is [labo-man002/job-scheduler](https://github.com/labo-man002/job-scheduler). It models requests, queue order, resource placement, allocation records, lifecycle, and release. Workload execution belongs to a separate layer.
+- The public workload-management project is now [Computelligence](https://github.com/labo-man002/computelligence), formerly `job-scheduler`. Preserve the existing portfolio case-study URL and historical article terminology. It models requests, queue order, resource placement, allocation records, lifecycle, and release. Workload execution belongs to a separate layer.
+- The 29 November portfolio refresh distinguishes the implemented workload-management interface and backend reference preparation from the review-branch synthetic replay and future comparison workspace. Do not equate modeled queueing outcomes with predicted GPU performance. Use an elegant editorial direction: dark forest opening with a labeled conceptual allocation illustration, warm paper reading sections, real project screenshots in selected work, a text-based professional case-study link and a prominent invitation to the existing interactive allocation story. Preserve the homepage timeline selection and keep professional imagery in Work. Case studies have chapter navigation and the replay chart uses the documented synthetic fixture only; keep article prose and diagram assets unchanged. Motion is restrained, optional in effect, and respects reduced-motion preferences.
 - Its current queue is process-local. The Scheduler chooses the next placement attempt; the transaction-local Placer chooses exact resource units. The Server coordinates admission and persistence; API routes own transaction commit and rollback.
 - Explain the topology connection in allocation writing: each cluster defines its layout, node coordinates are checked against it, and placement builds a fresh view of eligible nodes. That view derives neighbours and distances for the placement policy to use across supported grid layouts.
 - The merged leaf–spine model uses switches, ports, links, and the existing Node/NIC/GPU identities. Describe its path discovery and GPU candidate results by what the code implements; verify source before extending claims about allocation or bandwidth reservation.
@@ -42,10 +43,10 @@ This is the durable record of Khalil Ben Maaoui's choices for the portfolio and 
 - Introduce leaf–spine through the practical difference between a free GPU and a reachable candidate. Its query uses the same Node/GPU identities; a down NIC can exclude a free unit. Keep geometry, reachability, and allocation ownership clearly described by their roles.
 - End the article with the machine-state consequence: releasing a job's ownership does not make a GPU on a DOWN node available again.
 
-## Cinematic allocation story
+## Interactive allocation case study
 
-- Add a separate scroll-led interactive story at `/stories/inside-an-allocation/`, retaining the article as the reading version. Khalil requested a cinematic journey through a request, gateway, queue, and topology-aware placement.
-- Use authored SVG machine views, restrained binary transit, and optional user-enabled synthesized sound. Respect reduced motion; no autoplay audio.
+- Retain the separate scroll-led interactive case study at `/stories/inside-an-allocation/`, with the architecture article as the reading version. The user rejected the simplistic “Somewhere, two GPUs are waiting” framing on 29 November. Use mature technical investigation, concrete constraints, architectural boundaries, and a placement counterfactual. Keep the four-node fixture bounded and explicitly illustrative; the hypothetical Node 14 eligibility rule is not an implemented policy.
+- Use authored SVG machine views, an admission-contract diagram rather than decorative binary transit, and optional user-enabled synthesized sound. Respect reduced motion; no autoplay audio.
 - Ground the flow in current behaviour: smallest-fitting total-capacity cluster, FIFO/priority order, strict capacity wait, current inventory, Pack/Spread, exact ownership and release. Do not imply predictive scoring, starvation prevention, or workload execution.
 - Present leaf–spine reachability as a separate candidate-discovery lens, not as an automatic step inside the coordinate Placer. Example identities are illustrative.
 
