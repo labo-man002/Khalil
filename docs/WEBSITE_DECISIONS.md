@@ -1,6 +1,6 @@
 # Website and blog decisions
 
-Last updated: 10 November 2026.
+Last updated: 29 November 2026.
 
 This is the durable record of Khalil Ben Maaoui's choices for the portfolio and blog. Read it before future changes. Later explicit user direction takes precedence; revise the relevant decision when it changes. Implementation notes describe the current site and should be checked against source as the projects evolve.
 
@@ -22,7 +22,8 @@ This is the durable record of Khalil Ben Maaoui's choices for the portfolio and 
 ## Project accuracy and imagery
 
 - Read the actual project before proposing work or writing about it. Describe implemented behavior precisely and identify exploratory extensions as such.
-- The public workload-management project is [labo-man002/job-scheduler](https://github.com/labo-man002/job-scheduler). It models requests, queue order, resource placement, allocation records, lifecycle, and release. Workload execution belongs to a separate layer.
+- The public workload-management project is now [Computelligence](https://github.com/labo-man002/computelligence), formerly `job-scheduler`. Preserve the existing portfolio case-study URL and historical article terminology. It models requests, queue order, resource placement, allocation records, lifecycle, and release. Workload execution belongs to a separate layer.
+- The 29 November portfolio refresh distinguishes the implemented workload-management interface and backend reference preparation from the review-branch synthetic replay and future comparison workspace. Do not equate modeled queueing outcomes with predicted GPU performance. Keep the existing homepage visual treatment and a text link to the professional case study, without adding professional imagery or a Sparxity timeline entry.
 - Its current queue is process-local. The Scheduler chooses the next placement attempt; the transaction-local Placer chooses exact resource units. The Server coordinates admission and persistence; API routes own transaction commit and rollback.
 - Explain the topology connection in allocation writing: each cluster defines its layout, node coordinates are checked against it, and placement builds a fresh view of eligible nodes. That view derives neighbours and distances for the placement policy to use across supported grid layouts.
 - The merged leaf–spine model uses switches, ports, links, and the existing Node/NIC/GPU identities. Describe its path discovery and GPU candidate results by what the code implements; verify source before extending claims about allocation or bandwidth reservation.
