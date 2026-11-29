@@ -6,6 +6,10 @@ This is the durable record of Khalil Ben Maaoui's choices for the portfolio and 
 
 ## Purpose and voice
 
+**Standing principle, 29 November 2026:** this site is the owner’s public professional identity (واجهة), not a design playground. The previous cinematic and editorial iterations were rejected as immature in both design and content. Prioritize professional credibility, precise engineering evidence, intellectual depth, and a restrained, sophisticated visual hierarchy. The name and specialization lead; professional work and independent research follow, with their evidence and maturity clearly separated. Do not promote toy examples, decorative topology graphics, theatrical copy, invented experiments, or generic inspirational slogans on the homepage. Preserve the existing interactive allocation walkthrough as a supplementary educational resource rather than a flagship. Every substantial redesign must remain on a separate review branch until the owner approves a rendered review; do not merge merely because CI passes.
+
+The professional-identity redesign supersedes the earlier dark-forest cinematic homepage direction. Use a neutral warm canvas, dark slate evidence panel, disciplined typography, actual project imagery where useful, and concise navigation. The professional case study remains under Work; the homepage contains a compact textual summary of the established system scale and contribution, not a duplicate employment timeline.
+
 - Present Khalil's skills, experience, expertise, professional work, public projects, and engineering writing in one personal website.
 - Explain actual work and the reasoning behind it. Use concrete examples, architecture decisions, and insights supported by the projects.
 - Write in a clear, personal, direct voice. Avoid clichés, generic promotional copy, and inflated claims about complexity or impact.
